@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-11-soir",
+    "date": "2026-12-11",
+    "type": "soir",
+    "titre": "Censure ratée, Ukraine : qui est vraiment responsable ?",
+    "resume": "La censure échoue en France mais la scène recommence ; une journée meurtrière en Ukraine pose la question de l'attribution d'une attaque ; Israël au lendemain de l'investiture d'Eisenkot. Un épisode préparé avec l'intelligence artificielle.",
+    "themes": "Thème 1, Thème 4",
+    "duree": 272,
+    "octets": 1631901,
+    "lieu": "Kiev",
+    "coords": [
+      50.45,
+      30.52
+    ]
+  },
+  {
     "id": "2026-12-11-matin",
     "date": "2026-12-11",
     "type": "matin",

@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-12-bilan",
+    "date": "2026-12-12",
+    "type": "bilan",
+    "titre": "Bilan de la semaine : gagner un vote suffit-il à gouverner ?",
+    "resume": "Saxe-Anhalt, Israël, France, États-Unis, Nobel de la paix : cette semaine, le monde s'est joué à quelques voix près. Gouvernement minoritaire, motion de censure, shutdown, légal contre légitime : le bilan de la semaine du 5 au 11 décembre, avec les notions du programme à retenir.",
+    "themes": "Thème 1, Thème 2, Thème 4",
+    "duree": 562,
+    "octets": 3375165
+  },
+  {
     "id": "2026-12-11-soir",
     "date": "2026-12-11",
     "type": "soir",

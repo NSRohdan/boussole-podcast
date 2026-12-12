@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-12-soir",
+    "date": "2026-12-12",
+    "type": "soir",
+    "titre": "Catalogne, Belgique, Ukraine : qu'est-ce qui tient un pays ?",
+    "resume": "Puigdemont rentre à Barcelone après neuf ans d'exil, le gouvernement belge démissionne, deux trêves de fêtes sont annoncées en Ukraine : trois accords fragiles, une même question, qu'est-ce qui tient un pays ensemble ? Avec la correction du quiz de la semaine.",
+    "themes": "Thème 3, Thème 1, Thème 2",
+    "duree": 318,
+    "octets": 1906077,
+    "lieu": "Barcelone",
+    "coords": [
+      41.385,
+      2.173
+    ]
+  },
+  {
     "id": "2026-12-12-bilan",
     "date": "2026-12-12",
     "type": "bilan",

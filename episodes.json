@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-13-soir",
+    "date": "2026-12-13",
+    "type": "soir",
+    "titre": "Alliances à gauche : ralliement ou coalition ?",
+    "resume": "Les militants écologistes valident à 67 % l'alliance avec La France insoumise : pourquoi un même fait peut se raconter avec deux mots, et ce que 2002 et 1972 nous apprennent des alliances. Aussi : Serbie, G20 de Miami.",
+    "themes": "Thème 1, Thème 4",
+    "duree": 302,
+    "octets": 1811037,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-13-matin",
     "date": "2026-12-13",
     "type": "matin",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-13-matin",
+    "date": "2026-12-13",
+    "type": "matin",
+    "titre": "« L'ère du globalisme est terminée » : vrai ou faux ?",
+    "resume": "Samedi, JD Vance a annoncé la fin du « globalisme » ; le même jour, le Canada et l'Inde ont signé un accord de libre-échange. Pourquoi la mondialisation change de forme plus qu'elle ne disparaît, à deux jours du G20 de Miami. Aussi : démission du gouvernement belge, Kaliningrad, Cuba.",
+    "themes": "Thème 2",
+    "duree": 346,
+    "octets": 2074125,
+    "lieu": "Miami (G20)",
+    "coords": [
+      25.81,
+      -80.33
+    ]
+  },
+  {
     "id": "2026-12-12-soir",
     "date": "2026-12-12",
     "type": "soir",

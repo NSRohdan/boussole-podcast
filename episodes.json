@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-14-soir",
+    "date": "2026-12-14",
+    "type": "soir",
+    "titre": "Poutine au G20 : de l'annonce à la confirmation",
+    "resume": "Le Kremlin confirme ce que Donald Trump annonçait : Poutine s'adresse au G20 de Miami en visio, et Moscou valide des trêves pour les fêtes. À quoi sert un sommet qui ne peut rien imposer ? Aussi : Israël lance une commission d'enquête sur le 7-Octobre, et le gouvernement français survit à quatre motions de censure.",
+    "themes": "Thème 2, Thème 1, Thème 4",
+    "duree": 317,
+    "octets": 1902765,
+    "lieu": "Miami",
+    "coords": [
+      25.81,
+      -80.34
+    ]
+  },
+  {
     "id": "2026-12-14-matin",
     "date": "2026-12-14",
     "type": "matin",

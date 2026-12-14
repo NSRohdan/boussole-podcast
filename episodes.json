@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-14-matin",
+    "date": "2026-12-14",
+    "type": "matin",
+    "titre": "G20 de Miami : qui décide quand le sommet se tient chez Trump ?",
+    "resume": "Le G20 s'ouvre à Miami, dans un golf de Donald Trump. Qui fixe l'ordre du jour d'un forum sans pouvoir de contrainte ? On explique le consensus, le multilatéralisme et ce que l'hôte peut vraiment décider. Aussi : séisme en Chine, crise politique en Belgique.",
+    "themes": "Thème 2",
+    "duree": 349,
+    "octets": 2092413,
+    "lieu": "Miami",
+    "coords": [
+      25.79,
+      -80.19
+    ]
+  },
+  {
     "id": "2026-12-13-soir",
     "date": "2026-12-13",
     "type": "soir",

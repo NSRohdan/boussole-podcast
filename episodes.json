@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-15-matin",
+    "date": "2026-12-15",
+    "type": "matin",
+    "titre": "Réseaux sociaux : Paris peut-il décider seul pour les ados ?",
+    "resume": "Bruxelles ne s'oppose pas au projet français d'interdire les réseaux sociaux aux moins de quinze ans. Pourquoi l'Europe a son mot à dire, ce qu'est la subsidiarité, et pourquoi une loi vaut ce que vaut son contrôle. Aussi : le G20 de Miami face à Poutine, les futurs billets en euros, la mort de Raoni.",
+    "themes": "Thème 4, Thème 1",
+    "duree": 308,
+    "octets": 1849197,
+    "lieu": "Bruxelles",
+    "coords": [
+      50.846,
+      4.352
+    ]
+  },
+  {
     "id": "2026-12-14-soir",
     "date": "2026-12-14",
     "type": "soir",

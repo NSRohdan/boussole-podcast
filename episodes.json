@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-15-soir",
+    "date": "2026-12-15",
+    "type": "soir",
+    "titre": "Ukraine : pourquoi s'accorder sur les prisonniers, pas sur la paix ?",
+    "resume": "Russie et Ukraine ont commencé le plus grand échange de prisonniers de la guerre, pendant que le G20 de Miami s'achève. Pourquoi deux ennemis s'entendent-ils sur les prisonniers mais pas sur la paix ? Un détour par Genève 1949 et le pont de Glienicke en 1962, et la correction des questions du matin.",
+    "themes": "Thème 2, Thème 3, Thème 4",
+    "duree": 273,
+    "octets": 1636797,
+    "lieu": "Biélorussie",
+    "coords": [
+      53.9,
+      27.57
+    ]
+  },
+  {
     "id": "2026-12-15-matin",
     "date": "2026-12-15",
     "type": "matin",

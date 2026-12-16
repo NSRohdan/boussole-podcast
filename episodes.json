@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-16-matin",
+    "date": "2026-12-16",
+    "type": "matin",
+    "titre": "La France compte plus de décès que de naissances : et alors ?",
+    "resume": "Pour la première fois depuis 1945, les décès dépassent les naissances en France, selon le rapport annuel de l'Ined. Pourtant la population augmente encore : on décortique les deux soldes, la fécondité et les choix qui s'offrent à un État. Au programme aussi : le G20 de Miami sans un mot sur l'Ukraine.",
+    "themes": "Thème 1, Thème 2",
+    "duree": 325,
+    "octets": 1948413,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-15-soir",
     "date": "2026-12-15",
     "type": "soir",

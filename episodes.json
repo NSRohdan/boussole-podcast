@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-16-soir",
+    "date": "2026-12-16",
+    "type": "soir",
+    "titre": "Zelensky à Paris : pourquoi pas à Miami ?",
+    "resume": "Pourquoi le président ukrainien est reçu à Paris plutôt qu'invité au G20 : le projet d'intercepteur antimissile Freyja, l'autonomie stratégique et la CED de 1954. On apprend aussi à lire trois chiffres différents pour un même échange de prisonniers.",
+    "themes": "Thème 2, Thème 4",
+    "duree": 306,
+    "octets": 1839117,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-16-matin",
     "date": "2026-12-16",
     "type": "matin",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-17-soir",
+    "date": "2026-12-17",
+    "type": "soir",
+    "titre": "TikTok : pourquoi l'Europe punit une application à 1,9 milliard",
+    "resume": "L'Union européenne inflige une amende record sous le règlement sur les services numériques à TikTok pour son design addictif. On explique pourquoi on peut sanctionner la conception d'une plateforme, avec un détour par Microsoft en 2004. Et les nouvelles de la journée : hommage à Ginette Kolinka, Congrès américain, ONU.",
+    "themes": "Thème 4, Thème 2",
+    "duree": 276,
+    "octets": 1656237,
+    "lieu": "Bruxelles",
+    "coords": [
+      50.85,
+      4.35
+    ]
+  },
+  {
     "id": "2026-12-17-matin",
     "date": "2026-12-17",
     "type": "matin",

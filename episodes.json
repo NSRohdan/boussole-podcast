@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-17-matin",
+    "date": "2026-12-17",
+    "type": "matin",
+    "titre": "UE–Inde : pourquoi vingt ans pour un accord de libre-échange ?",
+    "resume": "L'Union européenne et l'Inde ont signé un accord de libre-échange après vingt ans de négociations. Pourquoi si long, que change la signature, et pourquoi ces accords sont-ils si contestés ? Avec un détour par 1860 et le traité Cobden-Chevalier.",
+    "themes": "Thème 2",
+    "duree": 352,
+    "octets": 2114013,
+    "lieu": "Bruxelles",
+    "coords": [
+      50.85,
+      4.35
+    ]
+  },
+  {
     "id": "2026-12-16-soir",
     "date": "2026-12-16",
     "type": "soir",

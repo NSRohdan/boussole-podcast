@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-18-matin",
+    "date": "2026-12-18",
+    "type": "matin",
+    "titre": "Budget : adopté sans que les députés votent ?",
+    "resume": "Le budget 2027 doit être définitivement adopté après deux derniers 49.3. Comment un texte peut-il passer sans vote « pour », pourquoi le Sénat fait-il la grimace, et qui a le dernier mot ? Avec un détour par la Constitution de 1958, la loi Epstein aux États-Unis, Vox en Espagne et la succession de Guterres.",
+    "themes": "Thème 1, Thème 2",
+    "duree": 356,
+    "octets": 2135325,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-17-soir",
     "date": "2026-12-17",
     "type": "soir",

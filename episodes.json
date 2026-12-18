@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-18-soir",
+    "date": "2026-12-18",
+    "type": "soir",
+    "titre": "Budget voté, rue sous tension : que peut l'État ?",
+    "resume": "Le budget 2027 en passe d'être adopté, la journée de mobilisation du 19 décembre jugée à haut risque, l'AfD et le pont de Crimée. Pourquoi ne pas supprimer le 49.3, et comment lire deux cadrages d'une même manifestation ?",
+    "themes": "Thème 1, Thème 4",
+    "duree": 280,
+    "octets": 1681293,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-18-matin",
     "date": "2026-12-18",
     "type": "matin",

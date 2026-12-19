@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-19-soir",
+    "date": "2026-12-19",
+    "type": "soir",
+    "titre": "Manifestation : 70 000 policiers pour 3 600 manifestants ?",
+    "resume": "Pourquoi un tel dispositif pour une mobilisation contre la vie chère ? Liberté de manifester et ordre public, trois cadrages d'une même journée, la Roumanie accuse la Russie en mer Noire, et la correction du quiz de la semaine.",
+    "themes": "Thème 1, Thème 4, Thème 2",
+    "duree": 269,
+    "octets": 1611597,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-19-bilan",
     "date": "2026-12-19",
     "type": "bilan",

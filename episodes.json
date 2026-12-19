@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-19-bilan",
+    "date": "2026-12-19",
+    "type": "bilan",
+    "titre": "Bilan de la semaine : de l'annonce à la réalité",
+    "resume": "Budget adopté mais pas encore en vigueur, G20 muet sur l'Ukraine, prisonniers aux chiffres divergents, tournant démographique, accord UE–Inde et amende TikTok : cinq événements, un fil rouge, l'écart entre ce qui est annoncé, signé et appliqué.",
+    "themes": "Thème 1, Thème 2, Thème 4",
+    "duree": 511,
+    "octets": 3068877
+  },
+  {
     "id": "2026-12-18-soir",
     "date": "2026-12-18",
     "type": "soir",

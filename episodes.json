@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-20-matin",
+    "date": "2026-12-20",
+    "type": "matin",
+    "titre": "Chambre des lords : peut-on supprimer une institution de mille ans ?",
+    "resume": "Le Royaume-Uni veut remplacer la Chambre des lords par un Sénat des nations et des régions, et le palais réagit. Pourquoi est-ce si difficile de réformer une institution ancienne, et quel est le rôle du roi ? Aussi : les chiffres de la mobilisation du 19 décembre, Dune 3 en Chine, le Liban.",
+    "themes": "Thème 1, Thème 4",
+    "duree": 361,
+    "octets": 2166141,
+    "lieu": "Londres",
+    "coords": [
+      51.499,
+      -0.125
+    ]
+  },
+  {
     "id": "2026-12-19-soir",
     "date": "2026-12-19",
     "type": "soir",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-20-soir",
+    "date": "2026-12-20",
+    "type": "soir",
+    "titre": "Liban : 200 000 personnes ou des milliers ? Comment compter une foule",
+    "resume": "Le Hezbollah rassemble une foule à Beyrouth contre le projet de désarmement : pourquoi les chiffres divergent, et un État est-il souverain si un groupe armé lui échappe ? Avec le point sur Tel-Aviv, le pont de Crimée et une méthode de dissertation.",
+    "themes": "Thème 2, Thème 3, Thème 4",
+    "duree": 314,
+    "octets": 1881597,
+    "lieu": "Beyrouth",
+    "coords": [
+      33.894,
+      35.502
+    ]
+  },
+  {
     "id": "2026-12-20-matin",
     "date": "2026-12-20",
     "type": "matin",

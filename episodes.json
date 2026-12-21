@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-21-matin",
+    "date": "2026-12-21",
+    "type": "matin",
+    "titre": "Serbie : qui a fait exploser l'usine de Baric ?",
+    "resume": "Seize morts dans l'explosion d'une usine d'armement près de Belgrade : selon le New York Times, le renseignement américain soupçonne la Russie, mais les causes restent officiellement inconnues. Comment attribue-t-on un sabotage, et pourquoi Belgrade hésite-t-elle à accuser ? Avec aussi Vance hué par de jeunes conservateurs, Macron au Liban et le Soudan.",
+    "themes": "Thème 2, Thème 4",
+    "duree": 315,
+    "octets": 1893117,
+    "lieu": "Baric, près de Belgrade",
+    "coords": [
+      44.68,
+      20.3
+    ]
+  },
+  {
     "id": "2026-12-20-soir",
     "date": "2026-12-20",
     "type": "soir",

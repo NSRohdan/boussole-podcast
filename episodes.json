@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-21-soir",
+    "date": "2026-12-21",
+    "type": "soir",
+    "titre": "Beyrouth : six ans après, des généraux arrêtés",
+    "resume": "Six ans après l'explosion du port de Beyrouth, un juge fait arrêter des hauts gradés et vise un ancien président : pourquoi si tard ? On suit aussi l'enquête européenne sur l'usine de Baric, en Serbie, la visite de Macron aux Casques bleus et le blocage de la loi sur la défense aux États-Unis.",
+    "themes": "Thème 1, Thème 2, Thème 4",
+    "duree": 264,
+    "octets": 1583517,
+    "lieu": "Beyrouth",
+    "coords": [
+      33.9,
+      35.52
+    ]
+  },
+  {
     "id": "2026-12-21-matin",
     "date": "2026-12-21",
     "type": "matin",

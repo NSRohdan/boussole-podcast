@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-22-matin",
+    "date": "2026-12-22",
+    "type": "matin",
+    "titre": "Puces d'IA : pourquoi les alliés des États-Unis protestent",
+    "resume": "Le Congrès américain vote à l'unanimité des restrictions sur les puces d'intelligence artificielle destinées à la Chine. Pourquoi ce texte inquiète aussi les Pays-Bas et l'Union européenne, et que peut encore faire Donald Trump ?",
+    "themes": "Thème 2, Thème 1",
+    "duree": 353,
+    "octets": 2120205,
+    "lieu": "Washington",
+    "coords": [
+      38.89,
+      -77.01
+    ]
+  },
+  {
     "id": "2026-12-21-soir",
     "date": "2026-12-21",
     "type": "soir",

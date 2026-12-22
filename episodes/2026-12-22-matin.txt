@@ -1,0 +1,45 @@
+Léa: Trois cent trente et une voix pour, zéro contre. Aux États-Unis, en ce moment, qui est capable de mettre tout le monde d'accord ?
+Hugo: Une puce électronique. Ou plutôt, la peur de la voir partir en Chine.
+Léa: Ici Boussole, l'actu décodée pour la spé histoire-géo, géopolitique et sciences po. Nous, Léa et Hugo, sommes des voix de synthèse, et l'épisode est préparé avec l'intelligence artificielle.
+Hugo: Jade, et toi qui écoutes, voici le sujet du jour. Le Congrès américain vient d'adopter des restrictions très dures sur l'exportation des puces d'intelligence artificielle.
+Léa: Attends, le Congrès, c'est quoi exactement ?
+Hugo: C'est le Parlement des États-Unis, avec deux assemblées : le Sénat et la Chambre des représentants. Le Sénat a voté dimanche, sans opposition. La Chambre a suivi lundi, sans une seule voix contre.
+Léa: Et une puce d'intelligence artificielle ?
+Hugo: C'est un composant capable de faire énormément de calculs en même temps. Sans ces puces, pas de grands modèles d'intelligence artificielle. Et aujourd'hui, les plus performantes sont surtout conçues par une entreprise américaine, Nvidia.
+Léa: Qu'est-ce que le texte change, concrètement ?
+Hugo: Trois choses à retenir. D'abord, certaines puces très puissantes ne pourraient pas être vendues à la Chine. Ensuite, il faudrait pouvoir vérifier où se trouvent les puces exportées, pour éviter qu'elles soient détournées. Enfin, le gouvernement devrait prévenir le Congrès avant d'autoriser certaines ventes.
+Léa: Et pourquoi maintenant ?
+Hugo: À cause d'un scandale. Une entreprise cliente de Nvidia, Megaspeed, est soupçonnée d'avoir permis à des sociétés chinoises d'accéder à des puces interdites. Le patron de Nvidia a été entendu par le Congrès, et son entreprise affirme avoir respecté la loi. Des enquêtes sont en cours, rien n'est jugé.
+Léa: Venons-en au mécanisme. Pourquoi une puce serait-elle une arme ?
+Hugo: Parce qu'elle sert à la fois à l'économie et à la défense. On appelle ça un bien à double usage : un même objet peut avoir un usage civil et un usage militaire. Celui qui contrôle la puce contrôle une partie de la puissance de demain.
+Léa: Donc les États-Unis ferment le robinet.
+Hugo: Ils veulent le fermer. On parle de goulot d'étranglement : un passage étroit, que presque tout le monde doit emprunter. Si tu tiens ce passage, tu pèses sur les autres sans tirer un seul coup de feu.
+Léa: La Chine réagit comment ?
+Hugo: Son ministère des Affaires étrangères accuse Washington d'abuser de la notion de sécurité nationale, et promet des mesures fermes si le texte devient loi.
+Léa: Si le texte devient loi ? Il n'est pas encore voté ?
+Hugo: Voté, oui. Mais il faut encore la signature du président. Et Donald Trump a jusqu'ici défendu la vente de puces à la Chine. Il pourrait opposer son veto, c'est-à-dire refuser de signer.
+Léa: Malgré un vote unanime ?
+Hugo: Oui, il en a le droit. Mais le Congrès peut passer outre, à condition de réunir les deux tiers des voix dans chacune des deux assemblées. Sur le papier, un vote sans opposition laisse de la marge. En pratique, des élus peuvent changer d'avis, et le calendrier compte. À cette heure, ni signature ni veto.
+Léa: C'est un bel exemple de séparation des pouvoirs.
+Hugo: Exactement. Le président mène la politique étrangère, mais le Congrès vote les lois. Et ici, les élus des deux camps lui disent : sur la Chine, nous voulons garder la main.
+Léa: Attends, Nvidia conçoit les puces. Mais qui les fabrique ?
+Hugo: En grande partie, des usines installées à Taïwan. Et Taïwan, c'est une île que la Chine considère comme une de ses provinces, alors qu'elle se gouverne elle-même.
+Léa: Donc la puce se retrouve au milieu d'une histoire de frontières.
+Hugo: Oui. Conçue aux États-Unis, gravée à Taïwan avec des machines venues des Pays-Bas. Aucun pays ne maîtrise toute la chaîne seul. C'est ce qu'on appelle l'interdépendance : chacun a besoin des autres, et chacun peut aussi gêner les autres.
+Léa: Et pour un lycéen qui utilise une application d'intelligence artificielle, qu'est-ce que ça change ?
+Hugo: Peut-être rien ce matin. Mais ces puces font tourner les outils que tu utilises. Qui a le droit de les acheter influence qui fabriquera ces outils demain, et selon quelles règles.
+Léa: Le détour historique ?
+Hugo: Pendant la guerre froide, les pays occidentaux avaient un comité, le Cocom, qui limitait les ventes de technologies au bloc soviétique. Et en mille neuf cent quatre-vingt-deux, le président Reagan a voulu empêcher des entreprises européennes d'équiper un gazoduc venant d'Union soviétique.
+Léa: Et les Européens ont accepté ?
+Hugo: Non. Ils ont protesté très fort, et Washington a fini par lever ces mesures. La différence aujourd'hui, c'est que la Chine est un partenaire commercial immense, mêlé à toutes les chaînes de production.
+Léa: Alors voici la question qui dérange. Ce texte vise la Chine. Pourquoi les alliés des États-Unis protestent-ils ?
+Hugo: Parce qu'il s'appliquerait aussi à eux. Une partie du texte pousse les pays alliés à imposer les mêmes restrictions. Sinon, ils pourraient avoir du mal à recevoir des puces américaines.
+Léa: Qui est concerné en Europe ?
+Hugo: Surtout les Pays-Bas, avec l'entreprise ASML, qui fabrique des machines indispensables pour graver les puces les plus fines. Le Premier ministre néerlandais juge cette partie du texte inutile. La présidente de la Commission européenne, Ursula von der Leyen, la regrette, car elle introduirait des règles extraterritoriales.
+Léa: Extraterritoriales : un pays qui applique sa loi hors de ses frontières.
+Hugo: C'est ça. Et pour nous, Européens, la question est très concrète : peut-on être l'allié d'un pays et refuser qu'il décide à qui nos entreprises vendent ?
+Léa: Et la Chine, elle peut se passer de ces puces ?
+Hugo: Elle essaie. Ce matin, une jeune entreprise chinoise, Moonshot, annonce un modèle capable de tourner sur des puces chinoises. Certains pensent que les interdictions freinent la Chine. D'autres qu'elles la poussent à fabriquer elle-même. Les deux effets peuvent exister en même temps.
+Léa: Trois idées à retenir.
+Hugo: Un : les puces sont devenues un instrument de puissance, au cœur du thème deux de ton programme sur les puissances internationales. Deux : aux États-Unis, le Congrès peut contraindre le président, mais cela se joue jusqu'au bout. Trois : quand une grande puissance applique sa loi aux autres, même ses alliés résistent.
+Léa: Jade, et toi qui écoutes, réfléchis-y : si tu gouvernais les Pays-Bas, suivrais-tu Washington ou défendrais-tu ton entreprise ? La réponse, avec ses arguments des deux côtés, arrive ce soir.

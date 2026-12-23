@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-23-soir",
+    "date": "2026-12-23",
+    "type": "soir",
+    "titre": "Présidentielle avancée : qui peut changer la date ?",
+    "resume": "La présidentielle de 2027 est avancée aux 11 et 25 avril : pourquoi, et qui proteste ? Et avant la trêve de Noël en Ukraine, qui peut vérifier qu'un cessez-le-feu est respecté ? Avec la correction du quiz du matin.",
+    "themes": "Thème 1, Thème 2",
+    "duree": 243,
+    "octets": 1459677,
+    "lieu": "Paris",
+    "coords": [
+      48.857,
+      2.352
+    ]
+  },
+  {
     "id": "2026-12-23-matin",
     "date": "2026-12-23",
     "type": "matin",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-24-matin",
+    "date": "2026-12-24",
+    "type": "matin",
+    "titre": "Starlink : qui tient l'interrupteur de la guerre ?",
+    "resume": "SpaceX reconnaît avoir bridé son réseau satellitaire en Ukraine. Comment une entreprise privée peut-elle peser sur une armée ? Aussi : la trêve de Noël, câbles coupés en 1914 et notion d'acteur non étatique.",
+    "themes": "Thème 2",
+    "duree": 336,
+    "octets": 2018397,
+    "lieu": "Kiev",
+    "coords": [
+      50.45,
+      30.52
+    ]
+  },
+  {
     "id": "2026-12-23-soir",
     "date": "2026-12-23",
     "type": "soir",

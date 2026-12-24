@@ -1,0 +1,52 @@
+Léa: Imagine une armée en pleine guerre. Et une entreprise privée, à l'étranger, qui bride à distance la connexion dont ses drones ont besoin.
+Hugo: Ce n'est pas un film. Hier soir, l'entreprise américaine SpaceX a reconnu l'avoir fait en Ukraine.
+Léa: Ici Boussole, l'actu décodée pour la spé histoire-géo, géopolitique et sciences po. Nous, Léa et Hugo, sommes des voix de synthèse, et l'épisode est préparé avec l'intelligence artificielle.
+Hugo: Jade, et toi qui écoutes, on commence par les faits. Starlink, c'est un réseau de milliers de petits satellites qui apporte internet presque partout. Il appartient à SpaceX, l'entreprise d'Elon Musk.
+Léa: Et l'Ukraine s'en sert beaucoup ?
+Hugo: Énormément. Pour les civils, pour les communications de l'armée, et aussi pour piloter des drones, ces engins sans pilote à bord.
+Léa: Qu'est-ce que SpaceX a fait, exactement ?
+Hugo: D'après son communiqué, à la mi-octobre, elle a fixé une limite : au-delà d'environ cent trente kilomètres à l'heure, un terminal Starlink ne reçoit plus correctement la connexion.
+Léa: Attends. Ce n'est pas la vitesse d'internet, alors ?
+Hugo: Non, c'est la vitesse à laquelle se déplace l'appareil. Une voiture sur une route n'est pas gênée. Un drone rapide, si.
+Léa: Et pourquoi avoir fait ça ?
+Hugo: SpaceX dit que ses services civils ne doivent pas servir à des drones de guerre, et qu'elle a ensuite constaté une utilisation non autorisée très importante, surtout avec des terminaux achetés dans le commerce.
+Léa: Et les militaires ukrainiens n'avaient pas leur propre contrat ?
+Hugo: Si. L'armée de l'air américaine a acheté pour eux environ trois mille cinq cents lignes spéciales. Selon SpaceX, elles étaient prévues pour la terre et la mer, pas pour les airs. L'entreprise dit avoir ensuite levé la limite sur ces lignes, pour protéger les civils.
+Léa: Donc tout est réglé ?
+Hugo: Non. SpaceX maintient la limite dans les territoires ukrainiens occupés par la Russie. Et elle annonce qu'un autre réseau, contrôlé par le gouvernement américain, sera pleinement disponible en Ukraine dans quelques semaines.
+Léa: Et Kiev, qu'est-ce qu'il en dit ?
+Hugo: Depuis octobre, l'Ukraine se plaint que ces restrictions mettent des vies en danger, parce qu'elles gênent l'interception des drones russes. Des responsables ukrainiens nient avoir violé les conditions d'utilisation, contrairement à ce qu'affirme Elon Musk. Et en novembre, le président Volodymyr Zelensky jugeait très grave qu'on restreigne le service au-dessus des zones occupées.
+Léa: Pourquoi est-ce si grave ?
+Hugo: Selon lui, c'est déjà traiter ces territoires comme s'ils n'étaient plus ukrainiens.
+Léa: Mettons-nous à la place de l'entreprise. Elle a peut-être des raisons.
+Hugo: Oui, et il faut les entendre. Un service civil transformé en arme, cela pose un problème à celui qui le vend. Il peut craindre pour sa responsabilité, ou craindre d'être entraîné dans la guerre.
+Léa: Et la place de l'Ukraine ?
+Hugo: Pour elle, ces drones servent aussi à se défendre, par exemple pour abattre des drones russes qui visent les villes. Deux logiques s'opposent : les conditions d'un contrat et la survie d'un pays envahi.
+Léa: Alors voici la question qui dérange. Comment une entreprise privée peut-elle limiter l'armée d'un pays en guerre ?
+Hugo: Parce qu'elle possède les satellites et qu'elle écrit les règles du service. Quand tu utilises le réseau de quelqu'un d'autre, c'est lui qui garde la main sur l'interrupteur, et il peut le régler à distance.
+Léa: Même quand c'est une guerre ?
+Hugo: Oui. Un pays peut avoir des soldats, un gouvernement, des frontières reconnues, et dépendre quand même d'un outil qu'il ne contrôle pas. On appelle cela une dépendance stratégique.
+Léa: Et SpaceX, c'est un État ?
+Hugo: Non. C'est ce qu'on appelle un acteur non étatique : une organisation qui pèse dans les relations internationales sans être un pays. Des entreprises géantes, des organisations non gouvernementales, des groupes armés.
+Léa: Mais cette entreprise reste américaine.
+Hugo: Exactement. Elle obéit aux lois de son pays et signe des contrats avec son gouvernement. La frontière entre choix d'entreprise et choix d'État n'est pas toujours claire. En octobre, l'agence Reuters rapportait une demande venue de la Maison-Blanche. Donald Trump l'a démentie, et rien ne l'a établie officiellement.
+Léa: Un détour par l'histoire ?
+Hugo: Août mille neuf cent quatorze. Dès le début de la Première Guerre mondiale, le Royaume-Uni coupe des câbles télégraphiques sous-marins allemands. Qui tient les tuyaux de l'information tient un levier.
+Léa: La différence ?
+Hugo: En mille neuf cent quatorze, c'est un État qui agit contre son ennemi. Aujourd'hui, c'est une entreprise, et le pays gêné est un pays que les États-Unis ont beaucoup aidé.
+Léa: Et pour nous, Européens ?
+Hugo: L'Union européenne prépare sa propre constellation de satellites, appelée Iris deux. Selon la Commission européenne, les services sont attendus à partir de deux mille trente.
+Léa: Et maintenant, qu'est-ce qui peut se passer ?
+Hugo: Ce sont des hypothèses. Le réseau du gouvernement américain arrive et réduit le problème. Ou bien il se fait attendre, et la querelle continue. Ou encore des élus américains, qui réclament déjà des explications, tentent d'encadrer ces entreprises par la loi.
+Léa: Qui aurait alors la main ?
+Hugo: Le gouvernement américain, davantage que l'entreprise. Mais pour l'Ukraine, la décision resterait prise à l'étranger. C'est ce qui rend ce dossier si important.
+Léa: Et la trêve de Noël, au fait ?
+Hugo: Elle a commencé hier soir, un peu après vingt-deux heures, heure de Paris, et doit durer jusqu'à vendredi soir. Juste avant, la Russie a mené des frappes massives, avec au moins douze morts. Donald Trump a salué une étape importante vers la paix. Au petit matin, je n'avais pas de bilan confirmé de violations.
+Léa: Comment saura-t-on si elle tient ?
+Hugo: Regarde si les tirs diminuent vraiment, qui accuse qui, et avec quelles preuves. Chaque camp a intérêt à dire que l'autre a commencé.
+Léa: Et le programme ?
+Hugo: Le thème sur les puissances. La puissance, ce n'est plus seulement des chars et des diplomates : c'est aussi le contrôle des réseaux.
+Léa: Trois idées à retenir ?
+Hugo: Un : Starlink est un service privé, pas un bien public. Deux : dépendre d'un réseau qu'on ne contrôle pas, c'est une faiblesse stratégique. Trois : des entreprises peuvent peser dans une guerre, sans être des États et sans être élues.
+Léa: Et la question pour aujourd'hui ?
+Hugo: Jade, et toi qui écoutes, réfléchis-y : une infrastructure aussi vitale devrait-elle pouvoir dépendre d'une seule entreprise ? On en reparle ce soir.

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-24-soir",
+    "date": "2026-12-24",
+    "type": "soir",
+    "titre": "Trêve de Noël : pourquoi est-il si dur de la prolonger ?",
+    "resume": "En Ukraine, la trêve de Noël tient en partie mais les deux camps s'accusent de violations, et la prolonger fait débat. Au programme aussi : la France et l'Iran, les lunettes de Meta aux Pays-Bas, et la correction du quiz.",
+    "themes": "Thème 2, Thème 4",
+    "duree": 259,
+    "octets": 1555149,
+    "lieu": "Kyiv",
+    "coords": [
+      50.45,
+      30.52
+    ]
+  },
+  {
     "id": "2026-12-24-matin",
     "date": "2026-12-24",
     "type": "matin",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-25-matin",
+    "date": "2026-12-25",
+    "type": "matin",
+    "titre": "Noël : un pape sans armée peut-il peser sur la guerre ?",
+    "resume": "Léon XIV prie pour la paix au milieu d'une trêve fragile entre la Russie et l'Ukraine : d'où vient le pouvoir d'un chef religieux sans armée ? Avec la crise des missiles de Cuba et la médiation du Beagle, puis les puces, la Belgique et El Niño.",
+    "themes": "Thème 5, Thème 2",
+    "duree": 300,
+    "octets": 1799517,
+    "lieu": "Rome (Saint-Pierre)",
+    "coords": [
+      41.902,
+      12.454
+    ]
+  },
+  {
     "id": "2026-12-24-soir",
     "date": "2026-12-24",
     "type": "soir",

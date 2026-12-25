@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-25-soir",
+    "date": "2026-12-25",
+    "type": "soir",
+    "titre": "Un missile russe en Finlande : quelle riposte possible ?",
+    "resume": "Une trêve de Noël qui tient à peu près, un missile « très probablement » russe abattu en Finlande, et la question du matin : un médiateur doit-il être neutre ? Espace aérien, articles 4 et 5 de l'Otan et correction du quiz.",
+    "themes": "Thème 2, Thème 3",
+    "duree": 257,
+    "octets": 1540461,
+    "lieu": "Finlande centrale",
+    "coords": [
+      62.5,
+      25.7
+    ]
+  },
+  {
     "id": "2026-12-25-matin",
     "date": "2026-12-25",
     "type": "matin",

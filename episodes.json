@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-26-bilan",
+    "date": "2026-12-26",
+    "type": "bilan",
+    "titre": "Bilan de la semaine : qui fixe la règle ?",
+    "resume": "Une présidentielle avancée, une trêve suivie de frappes, Starlink bridé, des puces sous contrôle, un missile en Finlande : cinq événements, une même question. Qui fixe la règle, et qui peut la faire respecter ?",
+    "themes": "Thème 1, Thème 2, Thème 3, Thème 5",
+    "duree": 531,
+    "octets": 3186525
+  },
+  {
     "id": "2026-12-25-soir",
     "date": "2026-12-25",
     "type": "soir",

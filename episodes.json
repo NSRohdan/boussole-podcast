@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-26-soir",
+    "date": "2026-12-26",
+    "type": "soir",
+    "titre": "Camembert made in USA : à qui appartient un nom ?",
+    "resume": "Une loi agricole américaine veut traiter camembert, brie ou parmesan comme des noms ordinaires : pourquoi l'Europe s'inquiète-t-elle ? Aussi : l'Ukraine après la trêve de Noël, la Finlande, Israël, et la correction du quiz de la semaine.",
+    "themes": "Thème 2, Thème 1",
+    "duree": 277,
+    "octets": 1662429,
+    "lieu": "Camembert (Normandie)",
+    "coords": [
+      48.894,
+      0.178
+    ]
+  },
+  {
     "id": "2026-12-26-bilan",
     "date": "2026-12-26",
     "type": "bilan",

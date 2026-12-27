@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-27-matin",
+    "date": "2026-12-27",
+    "type": "matin",
+    "titre": "Liban : dans un État, qui a le droit de porter des armes ?",
+    "resume": "Au Liban, le Hezbollah bloque l'accès à l'aéroport de Beyrouth et une frappe israélienne tue son chef militaire. Monopole de la violence légitime, accords de Taëf, crise de 2008 : ce que ce bras de fer dit de l'État. Et aussi : Serbie, Israël, Cuba, Bangladesh.",
+    "themes": "Thème 3, Thème 2",
+    "duree": 346,
+    "octets": 2079165,
+    "lieu": "Beyrouth",
+    "coords": [
+      33.89,
+      35.5
+    ]
+  },
+  {
     "id": "2026-12-26-soir",
     "date": "2026-12-26",
     "type": "soir",

@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-27-mensuel",
+    "date": "2026-12-27",
+    "type": "mensuel",
+    "titre": "Le programme en revue : qui décide, et au nom de quoi ?",
+    "resume": "Les notions de décembre reliées au programme : démocratie, puissances, frontières et regard critique sur l'information. Épisodes cités : https://boussolehggsp.fr/episodes/2026-12-18-matin/ https://boussolehggsp.fr/episodes/2026-12-19-bilan/ https://boussolehggsp.fr/episodes/2026-12-19-soir/ https://boussolehggsp.fr/episodes/2026-12-20-matin/ https://boussolehggsp.fr/episodes/2026-12-20-soir/ https://boussolehggsp.fr/episodes/2026-12-22-matin/ https://boussolehggsp.fr/episodes/2026-12-22-soir/ https://boussolehggsp.fr/episodes/2026-12-23-matin/ https://boussolehggsp.fr/episodes/2026-12-23-soir/ https://boussolehggsp.fr/episodes/2026-12-24-matin/ https://boussolehggsp.fr/episodes/2026-12-25-soir/ https://boussolehggsp.fr/episodes/2026-12-27-matin/",
+    "themes": "Thème 1, Thème 2, Thème 3, Thème 4",
+    "duree": 584,
+    "octets": 3506637
+  },
+  {
     "id": "2026-12-27-matin",
     "date": "2026-12-27",
     "type": "matin",

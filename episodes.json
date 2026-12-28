@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-28-soir",
+    "date": "2026-12-28",
+    "type": "soir",
+    "titre": "Frappes sur Cuba : un président peut-il bombarder seul ?",
+    "resume": "Les États-Unis ont frappé le port de La Havane. Droit international, pouvoirs de guerre du Congrès, souvenirs de 1961 et 1962 : de quoi comprendre une journée majeure. Et la correction du quiz sur la Serbie.",
+    "themes": "Thème 2, Thème 1",
+    "duree": 289,
+    "octets": 1732845,
+    "lieu": "La Havane",
+    "coords": [
+      23.136,
+      -82.359
+    ]
+  },
+  {
     "id": "2026-12-28-matin",
     "date": "2026-12-28",
     "type": "matin",

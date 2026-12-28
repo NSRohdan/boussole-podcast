@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-28-matin",
+    "date": "2026-12-28",
+    "type": "matin",
+    "titre": "Serbie : élu avec 85 %, mais par combien d'électeurs ?",
+    "resume": "Le candidat du mouvement étudiant est élu président de la Serbie avec près de 85 % des voix, mais seulement un tiers environ de participation. Comment distinguer légalité et légitimité, et que fait vraiment un président dans un régime parlementaire ?",
+    "themes": "Thème 1",
+    "duree": 329,
+    "octets": 1971597,
+    "lieu": "Belgrade",
+    "coords": [
+      44.816,
+      20.46
+    ]
+  },
+  {
     "id": "2026-12-27-mensuel",
     "date": "2026-12-27",
     "type": "mensuel",

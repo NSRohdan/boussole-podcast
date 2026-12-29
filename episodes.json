@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-29-soir",
+    "date": "2026-12-29",
+    "type": "soir",
+    "titre": "Cuba à l'ONU : que peuvent les mots face à la force ?",
+    "resume": "Au Conseil de sécurité, le chef de l'ONU rappelle le droit face à la force, tandis que les alliés de Washington marchent sur des œufs. Aussi : un enfant intronisé chef spirituel en Mongolie, et des vidéos qui ne montrent pas ce qu'elles prétendent.",
+    "themes": "Thème 2, Thème 5, Thème 4",
+    "duree": 275,
+    "octets": 1649037,
+    "lieu": "New York, siège de l'ONU",
+    "coords": [
+      40.749,
+      -73.968
+    ]
+  },
+  {
     "id": "2026-12-29-matin",
     "date": "2026-12-29",
     "type": "matin",

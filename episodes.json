@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-29-matin",
+    "date": "2026-12-29",
+    "type": "matin",
+    "titre": "Cuba à l'ONU : à quoi sert une réunion qu'un veto peut bloquer ?",
+    "resume": "Après les frappes américaines sur La Havane, le Conseil de sécurité se réunit en urgence, alors que les États-Unis y ont un droit de veto. Comment il fonctionne, pourquoi se réunir quand même, et ce que la crise de Suez de 1956 nous apprend.",
+    "themes": "Thème 2, Thème 1",
+    "duree": 333,
+    "octets": 1999965,
+    "lieu": "La Havane",
+    "coords": [
+      23.137,
+      -82.359
+    ]
+  },
+  {
     "id": "2026-12-28-soir",
     "date": "2026-12-28",
     "type": "soir",

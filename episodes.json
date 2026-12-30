@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-30-matin",
+    "date": "2026-12-30",
+    "type": "matin",
+    "titre": "Israël : une élection compte-t-elle si le perdant la refuse ?",
+    "resume": "Deux mois après les législatives israéliennes, des partisans de Benyamin Nétanyahou contestent le nouveau gouvernement, parfois violemment, et la justice est saisie. Alternance, recours devant le juge et précédent américain de 2000 : la spé histoire-géo, géopolitique et sciences po à partir de l'actu.",
+    "themes": "Thème 1",
+    "duree": 324,
+    "octets": 1942653,
+    "lieu": "Tel-Aviv",
+    "coords": [
+      32.08,
+      34.78
+    ]
+  },
+  {
     "id": "2026-12-29-soir",
     "date": "2026-12-29",
     "type": "soir",

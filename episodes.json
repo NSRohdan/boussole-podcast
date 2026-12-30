@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-30-soir",
+    "date": "2026-12-30",
+    "type": "soir",
+    "titre": "Cuba : une photo est-elle une preuve ?",
+    "resume": "Après un appel Trump-Poutine, de nouvelles discussions sur l'Ukraine sont annoncées pour janvier. À Cuba, les images de drones diffusées par Washington font débat : de 1962 à 2003, comment juger une preuve ? Et pourquoi Kim Jong Un condamne la frappe tout en ménageant Trump.",
+    "themes": "Thème 2, Thème 4",
+    "duree": 238,
+    "octets": 1427709,
+    "lieu": "La Havane",
+    "coords": [
+      23.11,
+      -82.37
+    ]
+  },
+  {
     "id": "2026-12-30-matin",
     "date": "2026-12-30",
     "type": "matin",

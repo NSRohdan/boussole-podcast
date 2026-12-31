@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-31-matin",
+    "date": "2026-12-31",
+    "type": "matin",
+    "titre": "Liban : les casques bleus s'en vont, pourquoi s'inquiéter ?",
+    "resume": "Le mandat de la Finul s'achève ce 31 décembre, avec un retrait étalé sur 2027 et une relève non décidée. Comment fonctionne une mission de maintien de la paix, et le parallèle avec le Sinaï en 1967. Aussi : trêve en Ukraine, gaz russe et Snapchat.",
+    "themes": "Thème 3, Thème 2",
+    "duree": 313,
+    "octets": 1880733,
+    "lieu": "Naqoura, sud du Liban",
+    "coords": [
+      33.118,
+      35.14
+    ]
+  },
+  {
     "id": "2026-12-30-soir",
     "date": "2026-12-30",
     "type": "soir",

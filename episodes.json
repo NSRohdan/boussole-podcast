@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-31-soir",
+    "date": "2026-12-31",
+    "type": "soir",
+    "titre": "Iran : menacer pour négocier ?",
+    "resume": "Le pétrole bondit alors que Washington envisage de nouvelles frappes contre l'Iran : qu'est-ce que la diplomatie coercitive ? Aussi : les dernières patrouilles de la Finul au Liban et les cyberattaques contre des sites publics français.",
+    "themes": "Thème 2, Thème 3, Thème 4",
+    "duree": 248,
+    "octets": 1488189,
+    "lieu": "Téhéran",
+    "coords": [
+      35.69,
+      51.39
+    ]
+  },
+  {
     "id": "2026-12-31-matin",
     "date": "2026-12-31",
     "type": "matin",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2027-01-01-soir",
+    "date": "2027-01-01",
+    "type": "soir",
+    "titre": "Réseaux sociaux avant 15 ans : la Grèce interdit, et la France ?",
+    "resume": "Depuis le 1er janvier, la Grèce interdit les réseaux sociaux aux moins de 15 ans. Où en est la France après la censure du Conseil constitutionnel, et faut-il vérifier l'âge de tout le monde ? Aussi : tempête Éric, Cuba, gaz russe et correction du quiz.",
+    "themes": "Thème 4, Thème 1, Thème 2",
+    "duree": 256,
+    "octets": 1536141,
+    "lieu": "Athènes",
+    "coords": [
+      37.98,
+      23.73
+    ]
+  },
+  {
     "id": "2027-01-01-matin",
     "date": "2027-01-01",
     "type": "matin",

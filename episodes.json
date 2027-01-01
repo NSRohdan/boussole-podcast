@@ -1,5 +1,20 @@
 [
   {
+    "id": "2027-01-01-matin",
+    "date": "2027-01-01",
+    "type": "matin",
+    "titre": "Macron peut-il revenir à l'Élysée après ses adieux ?",
+    "resume": "Derniers vœux du président : ce qu'il a dit, ce que ses adversaires répondent, et ce que la Constitution permet vraiment. En France, la limite porte sur deux mandats consécutifs : pourquoi, et comment font les États-Unis ?",
+    "themes": "Thème 1, Thème 4",
+    "duree": 299,
+    "octets": 1794045,
+    "lieu": "Paris",
+    "coords": [
+      48.87,
+      2.317
+    ]
+  },
+  {
     "id": "2026-12-31-soir",
     "date": "2026-12-31",
     "type": "soir",

@@ -1,5 +1,15 @@
 [
   {
+    "id": "2027-01-02-bilan",
+    "date": "2027-01-02",
+    "type": "bilan",
+    "titre": "Iran, Cuba, Liban : qui peut dire stop ?",
+    "resume": "La guerre contre l'Iran reprend cette nuit. Bilan d'une semaine de frappes, de veto, de casques bleus qui partent et de mandats limités : qui a le pouvoir de décider, et qui a le pouvoir d'arrêter ?",
+    "themes": "Thème 2, Thème 1, Thème 3",
+    "duree": 519,
+    "octets": 3116109
+  },
+  {
     "id": "2027-01-01-soir",
     "date": "2027-01-01",
     "type": "soir",
